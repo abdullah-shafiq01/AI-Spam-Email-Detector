@@ -1,0 +1,16 @@
+Training examples: 60
+Test examples: 20
+Accuracy: 90.00%
+
+              precision    recall  f1-score   support
+
+         ham       0.90      0.90      0.90        10
+        spam       0.90      0.90      0.90        10
+
+    accuracy                           0.90        20
+   macro avg       0.90      0.90      0.90        20
+weighted avg       0.90      0.90      0.90        20
+
+Confusion matrix (rows=true, columns=predicted; ham, spam):
+[[9 1]
+ [1 9]]
