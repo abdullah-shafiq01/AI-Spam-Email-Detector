@@ -38,18 +38,3 @@ The model does not inspect links, attachments or sender information. It may misc
 ## 8. Conclusion
 The project demonstrates a complete basic machine learning workflow from text data to an interactive classifier.
 
-## Viva questions and answers
-1. What is spam? Unwanted or unsolicited email.
-2. What is ham? A normal, non-spam message.
-3. What type of learning is used? Supervised learning, because examples have labels.
-4. What is classification? Assigning an input to a category.
-5. Which algorithm is used? Multinomial Naive Bayes.
-6. Why Naive Bayes? It is fast and works well as a baseline for text classification.
-7. What is TF-IDF? A way to weight words by their frequency in a document and rarity across documents.
-8. Why split the data? To test performance on examples not used for training.
-9. What is accuracy? Correct predictions divided by total predictions.
-10. What is a false positive? A normal email incorrectly marked spam.
-11. What is a false negative? A spam email incorrectly marked normal.
-12. What is Streamlit? A Python framework for simple interactive web apps.
-13. What is a pipeline? A sequence of preprocessing and model steps.
-14. Why is the dataset limited? It is small and synthetic, so results may not generalize.
