@@ -36,4 +36,4 @@ The split is stratified 75% training / 25% testing with random_state=42. The vec
 - Congratulations you won a cash prize claim now
 - Please send me the project report by Friday
 
-Predictions can be wrong, especially for unfamiliar messages.
+Predictions can be wrong especially for unfamiliar messages.
